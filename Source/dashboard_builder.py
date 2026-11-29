@@ -108,6 +108,11 @@ TEMPLATE = """<!DOCTYPE html>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>News Dashboard - {{ date }}</title>
+    <meta name="theme-color" content="#0f1117">
+    <meta name="apple-mobile-web-app-title" content="News">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
     <style>
         :root {
             --bg: #0f1117;
