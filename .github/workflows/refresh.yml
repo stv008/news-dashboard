@@ -61,7 +61,10 @@ jobs:
           key: articles-db-${{ github.run_id }}
 
       - name: Prepare index.html for Pages
-        run: cp Output/dashboard.html Output/index.html
+        run: |
+          cp Output/dashboard.html Output/index.html
+          # Home-screen / browser icons and web manifest
+          cp static/* Output/
 
 
       - name: Deploy to GitHub Pages
